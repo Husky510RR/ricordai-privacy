@@ -135,13 +135,13 @@
 
     <div class="section">
       <h2>2. Dati raccolti e come vengono utilizzati</h2>
-      <p>RicordAI raccoglie e tratta le seguenti categorie di dati, tutti salvati esclusivamente sul tuo dispositivo:</p>
+      <p>RicordAI raccoglie e tratta le seguenti categorie di dati, tutti salvati sul tuo dispositivo (alcuni vengono inviati ad Anthropic solo quando usi le funzioni di intelligenza artificiale, come descritto più sotto):</p>
       <ul>
         <li><strong>Nome utente</strong> — inserito volontariamente durante l'onboarding, usato per personalizzare l'esperienza</li>
         <li><strong>Scadenze ed eventi</strong> — creati dall'utente, salvati localmente tramite AsyncStorage</li>
         <li><strong>Foto di documenti</strong> — scattate o caricate dall'utente per la funzione Carte & Documenti, salvate sul dispositivo; solo se scegli la lettura con AI, la foto viene inviata ad Anthropic per l'elaborazione (solo per utenti Premium)</li>
         <li><strong>Preferenze</strong> — lingua, tema, sfondo, gruppi attivi</li>
-        <li><strong>Storico chat AI</strong> — le conversazioni con l'assistente AI, salvate localmente</li>
+        <li><strong>Storico chat AI</strong> — le conversazioni con l'assistente AI, salvate localmente; ogni domanda viene inviata ad Anthropic per generare la risposta</li>
       </ul>
     </div>
 
@@ -149,7 +149,7 @@
       <h2>3. Dati che NON raccogliamo</h2>
       <p>RicordAI non raccoglie:</p>
       <ul>
-        <li>Indirizzi IP o identificatori di rete</li>
+        <li>Indirizzi IP o identificatori di rete conservati da RicordAI (l'indirizzo IP è usato solo in modo tecnico per limitare le richieste abusive, vedi la sezione Anthropic API; per il Meta SDK vedi la relativa sezione)</li>
         <li>Dati di geolocalizzazione</li>
         <li>Dati di navigazione o profilazione</li>
         <li>Informazioni finanziarie o di pagamento</li>
@@ -170,6 +170,12 @@
 
       <div class="badge" style="margin-top:12px">APPLE (APNs)</div>
       <p>Le notifiche push vengono inviate tramite Apple Push Notification Service (APNs). Apple gestisce la consegna delle notifiche secondo la propria privacy policy.</p>
+
+      <div class="badge" style="margin-top:12px">REVENUECAT</div>
+      <p>Gli abbonamenti Premium sono gestiti tramite RevenueCat, che riceve un identificatore anonimo generato per l'installazione, le informazioni sugli acquisti (prodotto, stato e date dell'abbonamento) e alcuni dati tecnici di base (come l'indirizzo IP e il tipo di dispositivo) per verificare i diritti di accesso. Il pagamento è elaborato esclusivamente da Apple (App Store) o Google (Google Play): RicordAI non riceve né conserva dati di carte o di pagamento. Per maggiori informazioni: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></p>
+
+      <div class="badge" style="margin-top:12px">GOOGLE (ANDROID)</div>
+      <p>Su Android le notifiche e gli acquisti in-app si appoggiano ai servizi di Google (Google Play e, per le notifiche, Firebase Cloud Messaging), che li gestiscono secondo la propria privacy policy.</p>
 
       <div class="badge" style="margin-top:12px">META (FACEBOOK) SDK</div>
       <p>RicordAI utilizza il Meta SDK per finalità pubblicitarie e di misurazione delle campagne promozionali. Se acconsenti al tracciamento tramite il popup che iOS mostra al primo avvio dell'app (App Tracking Transparency), alcuni dati anonimi sul tuo utilizzo dell'app (es. installazione, eventi in-app) possono essere condivisi con Meta per misurare l'efficacia delle nostre campagne pubblicitarie su Facebook e Instagram. Non condividiamo mai nome, foto o contenuti delle tue scadenze. Puoi rifiutare il tracciamento in qualsiasi momento dalle Impostazioni del tuo dispositivo (Impostazioni → Privacy e sicurezza → Tracciamento). Per maggiori informazioni: <a href="https://www.facebook.com/privacy/policy">facebook.com/privacy/policy</a></p>
@@ -199,7 +205,7 @@
 
     <div class="section">
       <h2>7. Conservazione dei dati</h2>
-      <p>I dati vengono conservati sul dispositivo dell'utente fino a quando l'utente non li elimina manualmente o disinstalla l'app. RicordAI non ha accesso ai dati dell'utente in nessun momento.</p>
+      <p>I dati vengono conservati sul dispositivo dell'utente fino a quando l'utente non li elimina manualmente o disinstalla l'app. RicordAI non ha accesso ai dati archiviati sul dispositivo dell'utente.</p>
     </div>
 
     <div class="section">
@@ -235,13 +241,13 @@
 
     <div class="section">
       <h2>2. Data Collected and How It Is Used</h2>
-      <p>RicordAI collects and processes the following categories of data, all stored exclusively on your device:</p>
+      <p>RicordAI collects and processes the following categories of data, all stored on your device (some are sent to Anthropic only when you use the artificial intelligence features, as described below):</p>
       <ul>
         <li><strong>Username</strong> — voluntarily entered during onboarding, used to personalize the experience</li>
         <li><strong>Deadlines and events</strong> — created by the user, stored locally via AsyncStorage</li>
         <li><strong>Document photos</strong> — taken or uploaded by the user for the Cards & Documents feature, stored on the device; only if you choose AI reading, the photo is sent to Anthropic for processing (Premium users only)</li>
         <li><strong>Preferences</strong> — language, theme, background, active groups</li>
-        <li><strong>AI chat history</strong> — conversations with the AI assistant, stored locally</li>
+        <li><strong>AI chat history</strong> — conversations with the AI assistant, stored locally; each question is sent to Anthropic to generate the answer</li>
       </ul>
     </div>
 
@@ -249,7 +255,7 @@
       <h2>3. Data We Do NOT Collect</h2>
       <p>RicordAI does not collect:</p>
       <ul>
-        <li>IP addresses or network identifiers</li>
+        <li>IP addresses or network identifiers retained by RicordAI (the IP address is used only technically to limit abusive requests, see the Anthropic API section; for the Meta SDK see its section)</li>
         <li>Geolocation data</li>
         <li>Browsing or profiling data</li>
         <li>Financial or payment information</li>
@@ -270,6 +276,12 @@
 
       <div class="badge" style="margin-top:12px">APPLE (APNs)</div>
       <p>Push notifications are sent via Apple Push Notification Service (APNs). Apple handles notification delivery according to its own privacy policy.</p>
+
+      <div class="badge" style="margin-top:12px">REVENUECAT</div>
+      <p>Premium subscriptions are managed through RevenueCat, which receives an anonymous identifier generated for the installation, purchase information (product, subscription status and dates) and some basic technical data (such as IP address and device type) to verify access rights. Payment is processed exclusively by Apple (App Store) or Google (Google Play): RicordAI does not receive or store card or payment data. For more information: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></p>
+
+      <div class="badge" style="margin-top:12px">GOOGLE (ANDROID)</div>
+      <p>On Android, notifications and in-app purchases rely on Google services (Google Play and, for notifications, Firebase Cloud Messaging), which handle them according to Google's own privacy policy.</p>
 
       <div class="badge" style="margin-top:12px">META (FACEBOOK) SDK</div>
       <p>RicordAI uses the Meta SDK for advertising purposes and to measure the performance of our promotional campaigns. If you consent to tracking through the popup shown by iOS on first app launch (App Tracking Transparency), some anonymous data about your app usage (e.g. installation, in-app events) may be shared with Meta to measure the effectiveness of our advertising campaigns on Facebook and Instagram. We never share your name, photos, or deadline content. You can opt out of tracking at any time from your device Settings (Settings → Privacy & Security → Tracking). For more information: <a href="https://www.facebook.com/privacy/policy">facebook.com/privacy/policy</a></p>
@@ -299,7 +311,7 @@
 
     <div class="section">
       <h2>7. Data Retention</h2>
-      <p>Data is retained on the user's device until the user manually deletes it or uninstalls the app. RicordAI has no access to user data at any time.</p>
+      <p>Data is retained on the user's device until the user manually deletes it or uninstalls the app. RicordAI has no access to the data stored on the user's device.</p>
     </div>
 
     <div class="section">
