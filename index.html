@@ -124,7 +124,7 @@
 
     <div class="section">
       <div class="highlight">
-        <p>🔒 RicordAI non raccoglie, non archivia e non trasmette i tuoi dati personali a server propri. Tutti i dati rimangono sul tuo dispositivo.</p>
+        <p>🔒 RicordAI non crea account e non archivia i tuoi dati personali su server propri. Scadenze, note e documenti rimangono sul tuo dispositivo. Solo quando usi le funzioni di intelligenza artificiale, le informazioni necessarie (ad esempio il testo della domanda, nome e scadenze, o la foto di un documento) vengono inoltrate ad Anthropic per essere elaborate (vedi la sezione Anthropic API).</p>
       </div>
     </div>
 
@@ -139,7 +139,7 @@
       <ul>
         <li><strong>Nome utente</strong> — inserito volontariamente durante l'onboarding, usato per personalizzare l'esperienza</li>
         <li><strong>Scadenze ed eventi</strong> — creati dall'utente, salvati localmente tramite AsyncStorage</li>
-        <li><strong>Foto di documenti</strong> — scattate o caricate dall'utente per la funzione Carte & Documenti, salvate esclusivamente sul dispositivo (solo per utenti Premium)</li>
+        <li><strong>Foto di documenti</strong> — scattate o caricate dall'utente per la funzione Carte & Documenti, salvate sul dispositivo; solo se scegli la lettura con AI, la foto viene inviata ad Anthropic per l'elaborazione (solo per utenti Premium)</li>
         <li><strong>Preferenze</strong> — lingua, tema, sfondo, gruppi attivi</li>
         <li><strong>Storico chat AI</strong> — le conversazioni con l'assistente AI, salvate localmente</li>
       </ul>
@@ -163,7 +163,7 @@
       <p>RicordAI si avvale di servizi di terze parti per alcune funzionalità:</p>
 
       <div class="badge">ANTHROPIC API</div>
-      <p>Per generare risposte dell'assistente AI, il testo delle domande viene inviato alle API di Anthropic (Claude). Anthropic non utilizza i dati delle API per addestrare i propri modelli. I log tecnici vengono conservati temporaneamente per scopi di sicurezza. Per maggiori informazioni: <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a></p>
+      <p>Per generare risposte dell'assistente AI, il testo delle domande, il tuo nome, i titoli, i gruppi e le date delle scadenze e, quando usi la lettura con AI, le foto dei documenti vengono inviati alle API di Anthropic (Claude), tramite un servizio di instradamento gestito da RicordAI su Cloudflare che non conserva il contenuto delle richieste. Cloudflare può registrare per breve tempo dati tecnici di funzionamento (come metodo e indirizzo della richiesta) e utilizza l'indirizzo IP per limitare le richieste abusive. Anthropic non utilizza i dati delle API per addestrare i propri modelli. I log tecnici vengono conservati temporaneamente per scopi di sicurezza. Per maggiori informazioni: <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a></p>
 
       <div class="badge" style="margin-top:12px">COMPARATORI ASSICURATIVI</div>
       <p>Quando l'utente clicca su un link di comparazione (Segugio.it, Facile.it, MutuiOnline ecc.), viene reindirizzato al sito esterno. Da quel momento si applicano le privacy policy dei rispettivi siti. RicordAI potrebbe ricevere una commissione di affiliazione per i contratti stipulati.</p>
@@ -181,7 +181,7 @@
       <ul>
         <li><strong>Sandbox iOS</strong> — i dati sono inaccessibili ad altre app</li>
         <li><strong>Autenticazione biometrica</strong> — Face ID / Touch ID all'apertura dell'app</li>
-        <li><strong>Archiviazione locale</strong> — nessun dato transita su server propri di RicordAI</li>
+        <li><strong>Archiviazione locale</strong> — nessun dato viene archiviato su server propri di RicordAI</li>
       </ul>
     </div>
 
@@ -224,7 +224,7 @@
 
     <div class="section">
       <div class="highlight">
-        <p>🔒 RicordAI does not collect, store or transmit your personal data to any servers. All data remains on your device.</p>
+        <p>🔒 RicordAI does not create accounts and does not store your personal data on its own servers. Deadlines, notes and documents remain on your device. Only when you use the artificial intelligence features, the information needed (for example the text of your question, your name and deadlines, or the photo of a document) is forwarded to Anthropic for processing (see the Anthropic API section).</p>
       </div>
     </div>
 
@@ -239,7 +239,7 @@
       <ul>
         <li><strong>Username</strong> — voluntarily entered during onboarding, used to personalize the experience</li>
         <li><strong>Deadlines and events</strong> — created by the user, stored locally via AsyncStorage</li>
-        <li><strong>Document photos</strong> — taken or uploaded by the user for the Cards & Documents feature, stored exclusively on the device (Premium users only)</li>
+        <li><strong>Document photos</strong> — taken or uploaded by the user for the Cards & Documents feature, stored on the device; only if you choose AI reading, the photo is sent to Anthropic for processing (Premium users only)</li>
         <li><strong>Preferences</strong> — language, theme, background, active groups</li>
         <li><strong>AI chat history</strong> — conversations with the AI assistant, stored locally</li>
       </ul>
@@ -263,7 +263,7 @@
       <p>RicordAI uses third-party services for certain features:</p>
 
       <div class="badge">ANTHROPIC API</div>
-      <p>To generate AI assistant responses, question text is sent to Anthropic's APIs (Claude). Anthropic does not use API data to train its models. Technical logs are temporarily retained for security purposes. For more information: <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a></p>
+      <p>To generate AI assistant responses, question text, your name, the titles, groups and dates of your deadlines and, when you use AI reading, document photos are sent to Anthropic's APIs (Claude), through a routing service operated by RicordAI on Cloudflare that does not retain the content of requests. Cloudflare may briefly log technical operating data (such as the request method and address) and uses the IP address to limit abusive requests. Anthropic does not use API data to train its models. Technical logs are temporarily retained for security purposes. For more information: <a href="https://www.anthropic.com/privacy">anthropic.com/privacy</a></p>
 
       <div class="badge" style="margin-top:12px">INSURANCE COMPARATORS</div>
       <p>When a user clicks a comparison link (Segugio.it, Facile.it, MutuiOnline etc.), they are redirected to the external site. The respective site's privacy policies apply from that point. RicordAI may receive an affiliate commission for contracts signed.</p>
@@ -281,7 +281,7 @@
       <ul>
         <li><strong>iOS Sandbox</strong> — data is inaccessible to other apps</li>
         <li><strong>Biometric authentication</strong> — Face ID / Touch ID when opening the app</li>
-        <li><strong>Local storage</strong> — no data passes through RicordAI's own servers</li>
+        <li><strong>Local storage</strong> — no data is stored on RicordAI's own servers</li>
       </ul>
     </div>
 
